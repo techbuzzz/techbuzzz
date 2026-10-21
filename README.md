@@ -149,11 +149,11 @@ Free online presentation player powered by Marp Core. Paste Marp-flavored markdo
 ## 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Why AI Agents Degrade: Six Different Failures Behind One Word](https://techbuzzz.ru/blog/agent-degradation-measurement/)
-- [Organizational Design and Unit Economics for an AI-Native SDLC](https://techbuzzz.ru/blog/adlc-org-and-economics/)
-- [An ADLC Adoption Playbook: From Assistants to Agent-Driven Delivery](https://techbuzzz.ru/blog/adlc-adoption-playbook/)
-- [The Infrastructure an ADLC Actually Requires](https://techbuzzz.ru/blog/adlc-infrastructure/)
-- [Where the Bottleneck Moved: Code Review After Coding Agents](https://techbuzzz.ru/blog/ai-code-review-bottleneck/)<!-- BLOG-POST-LIST:END -->
+- [Delibera: a field note on the shape of the product](https://techbuzzz.ru/blog/delibera-field-note/)
+- [IC or Engineering Manager: How to Make the Decision Without Regretting It](https://techbuzzz.ru/blog/ic-vs-engineering-manager-decision-framework/)
+- [Multi-LLM Deliberation in .NET: Architecture and Measurements](https://techbuzzz.ru/blog/multi-llm-deliberation-dotnet/)
+- [What Leading a 30-Person Team Taught Me About Technical Clarity](https://techbuzzz.ru/blog/technical-clarity-at-scale/)
+- [The Architecture Decision Record That Prevents Accidental Microservices](https://techbuzzz.ru/blog/architecture-decision-record-prevents-accidental-microservices/)<!-- BLOG-POST-LIST:END -->
 
 ▶ [...more articles on techbuzzz.me](https://techbuzzz.me/blog/)
 
