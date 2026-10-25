@@ -149,11 +149,11 @@ Free online presentation player powered by Marp Core. Paste Marp-flavored markdo
 ## 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Delibera: a field note on the shape of the product](https://techbuzzz.ru/blog/delibera-field-note/)
-- [IC or Engineering Manager: How to Make the Decision Without Regretting It](https://techbuzzz.ru/blog/ic-vs-engineering-manager-decision-framework/)
-- [Multi-LLM Deliberation in .NET: Architecture and Measurements](https://techbuzzz.ru/blog/multi-llm-deliberation-dotnet/)
-- [What Leading a 30-Person Team Taught Me About Technical Clarity](https://techbuzzz.ru/blog/technical-clarity-at-scale/)
-- [The Architecture Decision Record That Prevents Accidental Microservices](https://techbuzzz.ru/blog/architecture-decision-record-prevents-accidental-microservices/)<!-- BLOG-POST-LIST:END -->
+- [A 90-Day Plan for Taking an Enterprise AI Initiative to Production](https://techbuzzz.me/blog/90-day-plan-enterprise-ai-production/)
+- [Why AI Delivery Fails After the PoC — and What Leaders Should Do](https://techbuzzz.me/blog/why-ai-delivery-fails-after-poc/)
+- [Delibera: a field note on the shape of the product](https://techbuzzz.me/blog/delibera-field-note/)
+- [IC or Engineering Manager: How to Make the Decision Without Regretting It](https://techbuzzz.me/blog/ic-vs-engineering-manager-decision-framework/)
+- [Multi-LLM Deliberation in .NET: Architecture and Measurements](https://techbuzzz.me/blog/multi-llm-deliberation-dotnet/)<!-- BLOG-POST-LIST:END -->
 
 ▶ [...more articles on techbuzzz.me](https://techbuzzz.me/blog/)
 
