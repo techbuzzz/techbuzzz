@@ -149,11 +149,11 @@ Free online presentation player powered by Marp Core. Paste Marp-flavored markdo
 ## 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Heartbeat with AI: when a team&#39;s rhythm stops being another meeting](https://techbuzzz.me/blog/ai-heartbeat-process/)
+- [AI SDLC Without the Magic: The L0→L7 Path from Repository to Governance](https://techbuzzz.me/blog/ai-sdlc-l0-l7-bottom-to-top/)
 - [WASM in .NET 10: What the .NET–Browser Boundary Costs](https://techbuzzz.me/blog/wasm-dotnet-10-boundary/)
 - [A 90-Day Plan for Taking an Enterprise AI Initiative to Production](https://techbuzzz.me/blog/90-day-plan-enterprise-ai-production/)
-- [Why AI Delivery Fails After the PoC — and What Leaders Should Do](https://techbuzzz.me/blog/why-ai-delivery-fails-after-poc/)
-- [Delibera: a field note on the shape of the product](https://techbuzzz.me/blog/delibera-field-note/)
-- [IC or Engineering Manager: How to Make the Decision Without Regretting It](https://techbuzzz.me/blog/ic-vs-engineering-manager-decision-framework/)<!-- BLOG-POST-LIST:END -->
+- [Why AI Delivery Fails After the PoC — and What Leaders Should Do](https://techbuzzz.me/blog/why-ai-delivery-fails-after-poc/)<!-- BLOG-POST-LIST:END -->
 
 ▶ [...more articles on techbuzzz.me](https://techbuzzz.me/blog/)
 
